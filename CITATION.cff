@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use ChartWalker, ChartWalker-Bench, or ChartWalker-Agent, please cite the paper below."
+title: "ChartWalker"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Ning
+  - family-names: Xie
+    given-names: Chenghan
+  - family-names: Yuan
+    given-names: Hanyang
+  - family-names: Li
+    given-names: Yi
+  - family-names: Huang
+    given-names: Renhong
+  - family-names: Kou
+    given-names: Qian
+  - family-names: Shi
+    given-names: Xiaofeng
+    orcid: "https://orcid.org/0009-0009-6052-7713"
+  - family-names: Zhou
+    given-names: Hua
+  - family-names: Xu
+    given-names: Jiarong
+repository-code: "https://github.com/downing777/ChartWalker_Pub"
+url: "https://arxiv.org/abs/2606.23997"
+date-released: 2026-06-22
+preferred-citation:
+  type: article
+  title: "ChartWalker: Benchmarking the Cross-Chart RAG Task with Hierarchical Knowledge Graphs"
+  authors:
+    - family-names: Tang
+      given-names: Ning
+    - family-names: Xie
+      given-names: Chenghan
+    - family-names: Yuan
+      given-names: Hanyang
+    - family-names: Li
+      given-names: Yi
+    - family-names: Huang
+      given-names: Renhong
+    - family-names: Kou
+      given-names: Qian
+    - family-names: Shi
+      given-names: Xiaofeng
+      orcid: "https://orcid.org/0009-0009-6052-7713"
+    - family-names: Zhou
+      given-names: Hua
+    - family-names: Xu
+      given-names: Jiarong
+  year: 2026
+  journal: "arXiv preprint arXiv:2606.23997"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2606.23997"
+  url: "https://arxiv.org/abs/2606.23997"
